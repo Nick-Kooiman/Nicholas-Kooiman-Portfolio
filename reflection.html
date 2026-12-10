@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Development Reflection | Nicholas Kooiman</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .reflection { max-width: 820px; margin: 0 auto; padding: 150px 24px 100px; }
+    .reflection h1 { font-size: clamp(42px, 7vw, 68px); }
+    .reflection article { color: var(--muted); line-height: 1.9; font-size: 17px; }
+    .reflection article p { margin: 0 0 24px; }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">NK</span><span>Nicholas Kooiman</span></a>
+      <a href="index.html">← Back to portfolio</a>
+    </nav>
+  </header>
+  <main class="reflection">
+    <p class="eyebrow"><span></span> AI integration reflection</p>
+    <h1>Building a portfolio with intention</h1>
+    <article>
+      <p>Creating this personal portfolio began with a broad question: how could I present my business, technology, and hospitality experience as a coherent professional story rather than a list of separate responsibilities? I reviewed the project rubric and my résumé to identify the most relevant information, then organized the site around four themes: an introduction, my background and skills, my professional experience, and contact options. The goal was to make the content feel personal while remaining clear and easy to navigate.</p>
+
+      <p>One of the biggest design challenges was choosing a visual identity that felt professional without becoming generic. I used a restrained green and cream palette inspired by a natural, grounded aesthetic, along with strong typography and generous spacing. The homepage uses a large statement, a simple availability badge, and a monogram in place of a traditional portrait. This allowed the site to feel polished while keeping attention on my experience and qualifications. Consistent section labels, dividers, and card patterns also helped the page feel cohesive from top to bottom.</p>
+
+      <p>Another challenge was presenting limited information without overstating it. I did not invent specific coursework or metrics that were not in my résumé. Instead, I translated my server and expeditor experience into clear examples of customer relationship building, operational coordination, training, quality control, and adaptability. I also kept areas of interest and education visible so a visitor can quickly understand the direction I am pursuing. The two project-style cards represent real workplace accomplishments and describe the skills behind them.</p>
+
+      <p>I used AI as a development assistant throughout the process. It helped organize the rubric, draft an initial visual and content structure, create HTML, CSS, and JavaScript, and identify accessibility features such as a skip link, descriptive labels, keyboard focus styles, and a mobile navigation menu. I used the advice as a starting point rather than accepting every suggestion automatically. I reviewed every section against the assignment requirements and adjusted wording, layout, and content to reflect my actual résumé.</p>
+
+      <p>The most difficult technical choices involved responsive behavior and maintaining a usable design on both desktop and mobile devices. I tested the structure through CSS breakpoints, created a collapsible navigation menu, and used flexible grids instead of fixed layouts. I also added a theme toggle because it demonstrates a small emerging-technology-style interaction while giving users control over their reading experience. The JavaScript is intentionally lightweight, so the page remains functional without a framework or backend.</p>
+
+      <p>This project taught me that a successful personal website is less about adding the most features and more about making good information easy to find. The process strengthened my understanding of HTML structure, responsive CSS, basic JavaScript, accessibility, and visual hierarchy. It also showed me how AI can accelerate development by generating alternatives and handling repetitive implementation, while the final decisions still require human judgment, accurate information, and careful review. My main takeaway is that responsible AI use works best as collaboration: AI helps produce and organize ideas, but I remain responsible for the content, quality, and professional presentation.</p>
+    </article>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">NK</span><span>Nicholas Kooiman</span></a>
+      <p>© <span id="year"></span> Nicholas Kooiman</p>
+      <a class="back-to-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <script>document.querySelector("#year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
